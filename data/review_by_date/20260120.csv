@@ -1,0 +1,4 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score
+20260120,002584.SZ,西陇科学,,0.960637,1,-0.014851,-0.021782,-0.051485,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,26.43,0.0,0.0
+20260120,300242.SZ,佳云科技,,0.367614,2,-0.051724,0.012539,-0.015674,0,非龙头,v1.0.1,0.0,10.0,0.65,0.0,19.4574,0.0,0.0
+20260120,600838.SH,上海九百,,0.0,3,-0.028429,-0.017768,-0.052594,0,非龙头,v1.0.1,0.0,10.0,0.6066666666666667,0.0,15.1351,0.0,0.0

@@ -1,0 +1,6 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score,feature_up_streak_days,feature_tracking_days
+20260311,601789.SH,宁波建工,,0.867986,1,0.024658,-0.10137,-0.120548,0,龙头,v1.0.19,0.0,10.0,0.0,1.0,48.4509,0.0,0.0,5.0,0.0
+20260311,002177.SZ,御银股份,,0.315823,2,0.043243,0.0,-0.050811,0,龙头,v1.0.19,0.0,10.0,0.64,0.0,29.1985,0.0,0.0,2.0,5.0
+20260311,300504.SZ,天邑股份,,0.183809,3,-0.05383,-0.07764,-0.1206,0,龙头,v1.0.19,0.0,10.0,0.0,0.0,15.5845,0.0,0.0,2.0,0.0
+20260311,001369.SZ,双欣材料,,0.0,4,0.020071,0.029516,0.117473,0,非龙头,v1.0.19,0.0,10.0,0.0,0.0,36.5302,0.0,0.0,1.0,0.0
+20260311,603158.SH,腾龙股份,,0.0,5,0.037551,0.013061,0.016327,0,非龙头,v1.0.19,0.0,10.0,0.0,0.0,15.0778,0.0,0.0,1.0,0.0

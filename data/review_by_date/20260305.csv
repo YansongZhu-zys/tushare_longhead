@@ -1,0 +1,4 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score,feature_up_streak_days,feature_tracking_days
+20260305,002339.SZ,积成电子,,0.904332,1,0.031521,0.033097,-0.007092,0,龙头,v1.0.15,0.0,10.0,0.0,1.0,24.8881,0.0,0.0,2.0,0.0
+20260305,002877.SZ,智能自控,,0.591325,2,0.000918,-0.003673,-0.049587,0,龙头,v1.0.15,0.0,10.0,0.0,1.0,15.2797,0.0,0.0,2.0,0.0
+20260305,300241.SZ,瑞丰光电,,0.279349,3,-0.069012,0.02977,0.051421,0,非龙头,v1.0.15,0.0,10.0,0.0,0.0,23.8549,0.0,0.0,1.0,0.0

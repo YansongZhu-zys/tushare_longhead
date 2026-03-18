@@ -1,0 +1,6 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score
+20260121,601616.SH,广电电气,,1.0,1,-0.044335,-0.124795,-0.155993,0,非龙头,v1.0.1,0.0,10.0,0.0,1.0,44.402,0.0,0.0
+20260121,002165.SZ,红 宝 丽,,0.848478,2,0.04171,0.136601,0.115746,0,非龙头,v1.0.1,0.0,10.0,0.0,1.0,39.7946,0.0,0.0
+20260121,002995.SZ,天地在线,,0.226641,3,-0.000923,0.158818,0.316713,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,22.083,0.0,0.0
+20260121,001360.SZ,南矿集团,,0.154366,4,0.034021,0.10474,0.130734,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,19.8853,0.0,0.0
+20260121,001202.SZ,炬申股份,,0.0,5,0.10005,-0.095097,-0.123328,1,非龙头,v1.0.1,0.0,10.0,0.0,0.0,15.1914,0.0,0.0

@@ -1,0 +1,43 @@
+{
+  "model_version": "v1.0.24",
+  "model_type": "linear",
+  "weights": {
+    "feature_yz_net_buy_ratio": 0.0,
+    "feature_sector_limit_count": 0.0,
+    "feature_board_time_score": 0.025622,
+    "feature_consecutive_limit_days": 0.087609,
+    "feature_turnover_rate": 0.176795,
+    "feature_chip_concentration": 0.0,
+    "feature_technical_score": 0.0,
+    "feature_up_streak_days": 0.573441,
+    "feature_tracking_days": 0.136534
+  },
+  "sentiment_weights": {
+    "highest_board": 0.4,
+    "board_success_rate": 0.35,
+    "limit_up_ratio": 0.25
+  },
+  "thresholds": {
+    "float_mv_min_100m": 20,
+    "float_mv_max_100m": 80,
+    "first_board_turnover_min": 15,
+    "long_only_sentiment_min": 60,
+    "reference_min_up_days": 2,
+    "tracking_lookback_trade_days": 120,
+    "up_streak_lookback_days": 40,
+    "min_up_streak_weight": 0.12,
+    "min_tracking_weight": 0.06,
+    "pool_enter_rank_max": 5,
+    "pool_enter_min_up_streak_days": 2,
+    "pool_exit_weak_days": 3,
+    "pool_exit_missing_days": 4,
+    "pool_score_ema_alpha": 0.35,
+    "pool_focus_top_n": 10,
+    "pool_core_top_n": 5,
+    "pool_watch_top_n": 8,
+    "pool_core_min_up_streak_days": 2,
+    "pool_core_min_tracking_days": 2,
+    "pool_core_min_focus_score": 0.35,
+    "pool_watch_min_up_streak_days": 1
+  }
+}

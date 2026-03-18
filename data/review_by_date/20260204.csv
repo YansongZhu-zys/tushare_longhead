@@ -1,0 +1,6 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score
+20260204,603381.SH,永臻股份,,0.960637,1,-0.057602,0.034091,0.171238,0,非龙头,v1.0.1,0.0,10.0,0.7033333333333334,0.0,21.2409,0.0,0.0
+20260204,301362.SZ,民爆光电,,0.634128,2,0.200026,0.183432,0.04798,1,龙头,v1.0.1,0.0,10.0,0.0,1.0,18.9783,0.0,0.0
+20260204,300423.SZ,昇辉科技,,0.605486,3,-0.053106,-0.031062,-0.066132,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,19.0446,0.0,0.0
+20260204,002830.SZ,名雕股份,,0.316573,4,-0.099838,0.089499,-0.104362,0,非龙头,v1.0.1,0.0,10.0,0.0,1.0,17.0145,0.0,0.0
+20260204,002278.SZ,神开股份,,0.0,5,-0.022933,-0.013204,-0.038916,0,非龙头,v1.0.1,0.0,10.0,0.75,0.0,15.3002,0.0,0.0

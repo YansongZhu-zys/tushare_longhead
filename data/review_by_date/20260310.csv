@@ -1,0 +1,5 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score,feature_up_streak_days,feature_tracking_days
+20260310,002575.SZ,群兴玩具,,1.0,1,-0.035147,-0.103175,-0.03288,0,龙头,v1.0.18,0.0,10.0,0.3433333333333334,1.0,29.0124,0.0,0.0,4.0,2.0
+20260310,002903.SZ,宇环数控,,0.383255,2,-0.040171,0.021732,-0.019756,0,龙头,v1.0.18,0.0,10.0,0.0,1.0,17.2641,0.0,0.0,2.0,0.0
+20260310,300629.SZ,新劲刚,,0.0,3,-0.032169,-0.079557,-0.139398,0,非龙头,v1.0.18,0.0,10.0,0.0,0.0,32.1168,0.0,0.0,1.0,0.0
+20260310,300936.SZ,中英科技,,0.0,4,-0.037923,0.024428,0.151179,0,非龙头,v1.0.18,0.0,10.0,0.0,0.0,18.1452,0.0,0.0,1.0,0.0

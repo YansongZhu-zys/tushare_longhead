@@ -1,0 +1,6 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score
+20260225,000890.SZ,法尔胜,,1.0,1,0.100137,0.156379,0.216735,1,龙头,v1.0.1,0.0,10.0,0.0,1.0,32.0725,0.0,0.0
+20260225,300437.SZ,清水源,,0.592669,2,0.059009,-0.030558,0.050053,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,26.1418,0.0,0.0
+20260225,300658.SZ,延江股份,,0.429008,3,0.074181,0.180636,0.268304,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,23.504,0.0,0.0
+20260225,001209.SZ,洪兴股份,,0.303777,4,0.100112,0.089319,-0.117603,1,非龙头,v1.0.1,0.0,10.0,0.0,0.0,21.4856,0.0,0.0
+20260225,000545.SZ,金浦钛业,,0.039363,5,-0.020468,0.017544,-0.005848,0,非龙头,v1.0.1,0.0,10.0,0.7366666666666667,1.0,16.5895,0.0,0.0

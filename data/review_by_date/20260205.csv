@@ -1,0 +1,5 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score
+20260205,301362.SZ,民爆光电,,1.0,1,0.041055,-0.004395,-0.105585,0,非龙头,v1.0.1,0.0,10.0,0.74,1.0,57.7983,0.0,0.0
+20260205,002995.SZ,天地在线,,0.432815,2,-0.037957,-0.164391,-0.247679,0,非龙头,v1.0.1,0.0,10.0,0.6266666666666667,0.0,34.3084,0.0,0.0
+20260205,002702.SZ,海欣食品,,0.050025,3,-0.022107,-0.058518,-0.188557,0,非龙头,v1.0.1,0.0,10.0,0.7633333333333333,0.0,17.2729,0.0,0.0
+20260205,002355.SZ,兴民智通,,0.039363,4,-0.033422,-0.028075,-0.092246,0,非龙头,v1.0.1,0.0,10.0,0.0,1.0,15.0466,0.0,0.0

@@ -1,0 +1,6 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score
+20260213,300812.SZ,易天股份,,0.960637,1,0.064176,0.090757,0.079741,0,非龙头,v1.0.1,0.0,10.0,0.75,0.0,32.0354,0.0,0.0
+20260213,300719.SZ,安达维尔,,0.956439,2,-0.028722,-0.040689,-0.079464,0,非龙头,v1.0.1,0.0,10.0,0.6233333333333333,0.0,31.9718,0.0,0.0
+20260213,603466.SH,风语筑,,0.491772,3,0.100171,0.083048,-0.060788,1,龙头,v1.0.1,0.0,10.0,0.0,0.0,24.9329,0.0,0.0
+20260213,000890.SZ,法尔胜,,0.03537,4,0.099502,0.330017,0.39801,1,非龙头,v1.0.1,0.0,10.0,0.37,0.0,18.0192,0.0,0.0
+20260213,300449.SZ,汉邦高科,,0.0,5,-0.052288,-0.084967,-0.081699,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,17.4834,0.0,0.0

@@ -1,0 +1,6 @@
+﻿date,ts_code,stock_name,concept,score,rank_in_day,next_1d_return,next_3d_return,next_5d_return,hit_limit_next_day,label,model_version,feature_yz_net_buy_ratio,feature_sector_limit_count,feature_board_time_score,feature_consecutive_limit_days,feature_turnover_rate,feature_chip_concentration,feature_technical_score
+20251225,001208.SZ,华菱线缆,,0.960637,1,0.030225,0.052677,0.012522,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,50.409,0.0,0.0
+20251225,002196.SZ,方正电机,,0.277107,2,0.002933,0.131232,0.104839,0,非龙头,v1.0.1,0.0,10.0,0.7666666666666666,0.0,27.0021,0.0,0.0
+20251225,300900.SZ,广联航空,,0.190143,3,0.123678,0.131689,0.185197,1,龙头,v1.0.1,0.0,10.0,0.0,0.0,24.0241,0.0,0.0
+20251225,603278.SH,大业股份,,0.079069,4,0.099656,0.330756,0.383162,1,非龙头,v1.0.1,0.0,10.0,0.0,1.0,18.8725,0.0,0.0
+20251225,300668.SZ,杰恩设计,,0.0,5,0.007143,0.081955,0.090977,0,非龙头,v1.0.1,0.0,10.0,0.0,0.0,17.5128,0.0,0.0

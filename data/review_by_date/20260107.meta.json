@@ -1,0 +1,24 @@
+{
+  "sentiment": {
+    "trade_date": "20260107",
+    "sentiment_score": 63.0,
+    "highest_board": 0.0,
+    "limit_up_count": 80.0,
+    "broken_count": 0.0,
+    "board_success_rate": 1.0,
+    "limit_up_ratio": 1.0,
+    "lead_sector_strength": 20.0,
+    "volume_factor": 1.05
+  },
+  "filter_stats": {
+    "total_limit_pool": 127.0,
+    "limit_up_pool": 80.0,
+    "with_basic_pool": 80.0,
+    "after_mv_filter": 32.0,
+    "after_turnover_filter": 12.0,
+    "mv_min_100m": 20.0,
+    "mv_max_100m": 80.0,
+    "turnover_min": 15.0
+  },
+  "model_version": "v1.0.1"
+}
