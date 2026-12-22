@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+data_live/
+web/node_modules/
+web/dist/
+*.log
+.DS_Store
